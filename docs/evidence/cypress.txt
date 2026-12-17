@@ -1,0 +1,74 @@
+
+> e2e
+> cypress run
+
+
+================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        16.6.0                                                                         │
+  │ Browser:        Electron 150 (headless) (deprecated)                                           │
+  │ Node Version:   v26.12.1 (/opt/homebrew/Cellar/node/26.12.1/bin/node)                          │
+  │ Specs:          1 found (notes.cy.js)                                                          │
+  │ Searched:       cypress/e2e/**/*.cy.{js,jsx,ts,tsx}                                            │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+Warning: The Electron browser is deprecated as a test browser and will be removed in a future version of Cypress.
+
+Switch to Chrome or another installed browser to avoid a breaking change when you upgrade.
+
+Read more about supported browsers: https://on.cypress.io/launching-browsers
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  notes.cy.js                                                                     (1 of 1)
+
+
+  ✓ manages an account and private notes (7438ms)
+  ✓ rejects invalid sessions (104ms)
+
+  2 passing (8s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        2                                                                                │
+  │ Passing:      2                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  9                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     7 seconds                                                                        │
+  │ Spec Ran:     notes.cy.js                                                                      │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /Users/vivek/Desktop/MyNotes/client/cypress/screenshots/notes.cy.js/home.png        (2000x1320)
+  -  /Users/vivek/Desktop/MyNotes/client/cypress/screenshots/notes.cy.js/signup.png      (2000x1320)
+  -  /Users/vivek/Desktop/MyNotes/client/cypress/screenshots/notes.cy.js/create.png      (2000x1458)
+  -  /Users/vivek/Desktop/MyNotes/client/cypress/screenshots/notes.cy.js/notes.png       (2000x1320)
+  -  /Users/vivek/Desktop/MyNotes/client/cypress/screenshots/notes.cy.js/edit.png        (2000x1458)
+  -  /Users/vivek/Desktop/MyNotes/client/cypress/screenshots/notes.cy.js/signin.png      (2000x1320)
+  -  /Users/vivek/Desktop/MyNotes/client/cypress/screenshots/notes.cy.js/mobile.png       (780x1936)
+  -  /Users/vivek/Desktop/MyNotes/client/cypress/screenshots/notes.cy.js/profile.png     (2000x1438)
+  -  /Users/vivek/Desktop/MyNotes/client/cypress/screenshots/notes.cy.js/users.png       (2000x1320)
+
+
+================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  notes.cy.js                              00:07        2        2        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✔  All specs passed!                        00:07        2        2        -        -        -  
+
