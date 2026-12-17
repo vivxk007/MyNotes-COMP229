@@ -12,7 +12,7 @@ const noteRoutes = require("./routes/noteRoutes");
 const app = express();
 
 // Allow the frontend to communicate with our backend
-app.use(cors());
+app.use(cors({ origin: process.env.CLIENT_ORIGIN || "http://localhost:5173" }));
 
 // Allow Express to read JSON data sent by users
 app.use(express.json());
@@ -66,6 +66,6 @@ async function startServer() {
 }
 
 startServer().catch((error) => {
-  console.error("Could not start MyNotes:", error.message);
+  console.error("Could not start MyNotes:", error.name);
   process.exit(1);
 });
