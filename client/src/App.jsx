@@ -1,16 +1,15 @@
-import React, { useState } from "react"
+import React from "react"
 import { Link, NavLink, Navigate, Route, Routes, useLocation, useNavigate } from "react-router-dom"
 import Account from "./Account"
 import { Notes, Editor } from "./Notes"
 
 export default function App() {
-  const [signedIn, setSignedIn] = useState(!!sessionStorage.getItem("token"))
+  const signedIn = !!sessionStorage.getItem("token")
   const navigate = useNavigate()
   const location = useLocation()
 
   function signOut(message) {
     sessionStorage.removeItem("token")
-    setSignedIn(false)
     navigate("/", { replace: true, state: { message } })
   }
 
@@ -55,7 +54,7 @@ export default function App() {
         <Route path="/" element={home} />
         {["signin", "signup"].map(page => <Route key={page} path={"/" + page}
           element={signedIn ? <Navigate to="/" replace /> :
-            <Account page={page} onLogin={() => setSignedIn(true)} />} />)}
+            <Account page={page} />} />)}
         <Route path="/notes" element={privatePage(<Notes />)} />
         <Route path="/notes/new" element={privatePage(<Editor />)} />
         <Route path="/notes/:id/edit" element={privatePage(<Editor />)} />

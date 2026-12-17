@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react"
 import { Link, useNavigate } from "react-router-dom"
 import { api } from "./api"
 
-export default function Account({ page, onLogin, signOut }) {
+export default function Account({ page, signOut }) {
   const profile = page === "profile"
   const [user, setUser] = useState(null)
   const [error, setError] = useState("")
@@ -30,8 +30,7 @@ export default function Account({ page, onLogin, signOut }) {
         const path = page === "signup" ? "/users/register" : "/users/login"
         const data = await api(path, "POST", fields)
         sessionStorage.setItem("token", data.token)
-        onLogin()
-        navigate("/", { replace: true, state: { message: "Welcome, " + data.user.name + "!" } })
+        navigate("/", { replace: true, state: { message: "Signed in." } })
       }
     } catch (err) {
       setError(err.message)
