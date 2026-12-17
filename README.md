@@ -30,12 +30,3 @@ Send JSON bodies with `Content-Type: application/json`. Registration and login r
 
 Note titles and content must contain text. Invalid input returns 400, invalid credentials or tokens return 401, missing notes or notes owned by another account return 404, and duplicate emails return 409.
 
-## Manual checks
-
-1. Capture the MongoDB connection message and the welcome response.
-2. Register two disposable users with different emails. Log in as user A, read the profile, update it, and verify the changes with another GET. If you update the password, check that only the new password works for login.
-3. As user A, create a note. Save its `_id`, list your notes, and read and edit the note using its ID.
-4. Send a private request without a token and capture the 401. Use user B's token to list notes and to read, edit, and delete user A's note. The list should omit it and each request by ID should return 404.
-5. As user A, delete the note, then confirm that reading it gives 404. Create a second note, delete user A's account, then confirm the old token gives 401. In MongoDB Compass, verify that the account and its remaining note are gone and that user B still exists.
-
-In screenshots, hide passwords, password hashes, tokens, and the JWT secret.
