@@ -24,6 +24,7 @@ export default function App() {
         <small>PERSONAL FLIGHT BAG</small>
         <h1>{signedIn ? "MyNotes" : "Welcome to MyNotes"}</h1>
         <p>Keep your checklists, ideas and daily notes in one private place.</p>
+        <p>Secure cloud storage for your personal notes.</p>
         {!signedIn && <div className="actions">
           <Link className="button" to="/signup">Sign Up</Link>
           <Link to="/signin">Sign In</Link>
