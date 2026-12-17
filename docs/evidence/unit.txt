@@ -1,0 +1,13 @@
+
+> test
+> vitest run --environment jsdom
+
+
+ RUN  v5.1.2 /Users/vivek/Desktop/MyNotes/client
+
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  04:42:02
+   Duration  858ms (environment 65%, import 21%, tests 8%, transform 5%, worker 1%)
+
